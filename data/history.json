@@ -1,0 +1,60 @@
+[
+  {
+    "id": "685f78f9-ccb9-4408-99c2-b5dfe4600782",
+    "input": {
+      "distance": 250,
+      "consumption": 8,
+      "fuelPrice": 200,
+      "passengers": 4,
+      "tolls": 1000
+    },
+    "result": {
+      "fuelLitres": 20,
+      "totalCost": 5000,
+      "costPerPassenger": 1250,
+      "roundTripCost": 10000,
+      "category": "With tolls"
+    },
+    "createdAt": "2026-12-13T10:18:57.813Z",
+    "author": {
+      "fullName": "Dyussenbay Damir",
+      "group": "SE-2523"
+    }
+  },
+  {
+    "id": "9a9c6822-05e3-4a44-8ba0-0c9a9daf18d4",
+    "input": {
+      "distance": 250,
+      "consumption": 8,
+      "fuelPrice": 200,
+      "passengers": 4,
+      "tolls": 1000
+    },
+    "result": {
+      "fuelLitres": 20,
+      "totalCost": 5000,
+      "costPerPassenger": 1250,
+      "roundTripCost": 10000,
+      "category": "With tolls"
+    },
+    "createdAt": "2026-12-13T10:26:24.446Z"
+  },
+  {
+    "id": "a596120c-76a5-45e8-bcb8-167dfec9f3aa",
+    "input": {
+      "distance": 250,
+      "consumption": 8,
+      "fuelPrice": 200,
+      "passengers": 4,
+      "tolls": 1000
+    },
+    "result": {
+      "fuelLitres": 20,
+      "totalCost": 5000,
+      "costPerPassenger": 1250,
+      "roundTripCost": 10000,
+      "category": "With tolls"
+    },
+    "createdAt": "2026-12-13T10:33:46.803Z"
+  }
+]

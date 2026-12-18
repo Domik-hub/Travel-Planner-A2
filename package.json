@@ -1,0 +1,16 @@
+{
+  "name": "wt2-6-dyussenbay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Road-trip cost calculator for Web Technologies 2, variant 6",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {}
+}
