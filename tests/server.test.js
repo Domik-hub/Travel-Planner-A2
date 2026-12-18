@@ -4,12 +4,12 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 const http = require('node:http');
-const { createServer } = require('../server');
+const { createApp } = require('../app');
 
 async function fixture(t) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'wt2-travel-'));
   const file = path.join(dir, 'history.json');
-  const server = createServer({ historyFile: file, log() {} });
+  const server = http.createServer(createApp({ historyFile: file, log() {} }));
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   t.after(async () => {
     await new Promise(resolve => server.close(resolve));
