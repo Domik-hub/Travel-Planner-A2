@@ -1,0 +1,112 @@
+[
+  {
+    "id": "61eb4e33-0a16-4ea9-9bfa-14799c29276a",
+    "title": "Charyn Canyon with Dyussenbay Damir",
+    "country": "KZ",
+    "startDate": "2026-05-09",
+    "endDate": "2026-05-09",
+    "budget": 26000,
+    "status": "done",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "aa58b1da-daf2-4bd2-9641-3386e9127f11",
+    "title": "Samarkand by train",
+    "country": "UZ",
+    "startDate": "2026-09-12",
+    "endDate": "2026-09-16",
+    "budget": 145000,
+    "status": "done",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "04587549-97d5-4d73-8bc0-9f755be9ab48",
+    "title": "Almaty winter break",
+    "country": "KZ",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-26",
+    "budget": 186000,
+    "status": "ongoing",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "62feff1a-1e64-4a71-87d1-16de6519835b",
+    "title": "Istanbul food tour",
+    "country": "TR",
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-09",
+    "budget": 395000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "24fe4d79-254b-48fe-971a-d2bccfc72ae8",
+    "title": "Burabay ski weekend",
+    "country": "KZ",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07",
+    "budget": 78000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "368ae4d1-e16b-4e7a-89e5-d7c7172c3b20",
+    "title": "Tbilisi and Kazbegi",
+    "country": "GE",
+    "startDate": "2027-03-20",
+    "endDate": "2027-03-27",
+    "budget": 360000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "e5715f5e-868d-4766-9036-8fe9588a97a4",
+    "title": "Kyoto gardens",
+    "country": "JP",
+    "startDate": "2027-04-02",
+    "endDate": "2027-04-10",
+    "budget": 825000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "5a09c004-2247-4b5d-a249-005a929bd1dc",
+    "title": "Bishkek and Ala Archa",
+    "country": "KG",
+    "startDate": "2027-05-01",
+    "endDate": "2027-05-04",
+    "budget": 117500,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "265273d4-70c0-42bd-8953-3646b6d551f0",
+    "title": "Aktau coast",
+    "country": "KZ",
+    "startDate": "2027-06-10",
+    "endDate": "2027-06-15",
+    "budget": 210000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  },
+  {
+    "id": "6d71c7b7-926e-4b11-9c1c-a00a93701330",
+    "title": "Lake Issyk-Kul",
+    "country": "KG",
+    "startDate": "2027-07-11",
+    "endDate": "2027-07-18",
+    "budget": 154000,
+    "status": "planned",
+    "createdAt": "2026-05-01T10:00:00.000Z",
+    "updatedAt": "2026-05-01T10:00:00.000Z"
+  }
+]
