@@ -1,0 +1,17 @@
+<%- include('../partials/header', { title: 'Trip details' }) %>
+<% if (message) { %><p role="status"><%= message %></p><% } %>
+<h1><%= trip.title %></h1>
+<section class="grid">
+  <div><small>Country</small><br><%= trip.country %></div>
+  <div><small>Status</small><br><%= trip.status %></div>
+  <div><small>Budget</small><br><%= money(trip.budget) %></div>
+  <div><small>Departure</small><br><%= trip.startDate %></div>
+  <div><small>Return</small><br><%= trip.endDate %></div>
+  <div><small>Updated</small><br><%= trip.updatedAt.slice(0, 10) %></div>
+</section>
+<form class="row" method="post" action="/trips/<%= trip.id %>/delete" onsubmit="return confirm('Delete this trip?')">
+  <a class="button" href="/trips/<%= trip.id %>/edit">Edit trip</a>
+  <a href="/trips">All trips</a>
+  <button class="danger">Delete</button>
+</form>
+<%- include('../partials/footer') %>

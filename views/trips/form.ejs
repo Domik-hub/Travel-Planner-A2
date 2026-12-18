@@ -1,0 +1,9 @@
+<%- include('../partials/header', { title: 'Itinerary' }) %>
+<h1><%= id ? 'Edit trip' : 'New trip' %></h1>
+<% if (message) { %><p class="bad" role="alert"><%= message %></p><% } %>
+<form method="post" action="/trips<%= id ? '/' + id : '' %>">
+  <%- include('../partials/fields', { fields: schema.trips }) %>
+  <button><%= id ? 'Save changes' : 'Create trip' %></button>
+  <a href="/trips">Cancel</a>
+</form>
+<%- include('../partials/footer') %>

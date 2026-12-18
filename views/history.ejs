@@ -1,0 +1,7 @@
+<%- include('partials/header',{title:'History'}) %>
+<h1>Recent calculations</h1>
+<% if (!rows.length) { %>No calculations yet.<% } %>
+<% for (const row of rows) { %><section><small><%= row.createdAt %></small>
+<h2><%= row.input.distance %> km · <%= money(row.result.totalCost) %></h2>
+<%= row.input.passengers %> passengers · <%= money(row.result.costPerPassenger) %> each</section><% } %>
+<%- include('partials/footer') %>

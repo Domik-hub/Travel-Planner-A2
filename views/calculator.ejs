@@ -1,0 +1,6 @@
+<%- include('partials/header',{title:'Calculator'}) %>
+<h1>Trip calculator</h1><p class="bad"><%= message %></p>
+<% if (result) { %><%- include('partials/result') %><% } %>
+<form method="post" action="/calculate">
+<%- include('partials/fields',{fields:schema.costs}) %><button>Calculate trip</button></form>
+<%- include('partials/footer') %>
