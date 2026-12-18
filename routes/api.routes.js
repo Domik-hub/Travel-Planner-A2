@@ -1,0 +1,16 @@
+const validate = require('../middlewares/validate')
+const { costs } = require('../lib/schema')
+const router = require('express').Router()
+const trips = require('../controllers/trips.controller')
+const calc = require('../controllers/calculator.controller')
+router.use((req, res, next) => { res.locals.api = true; next() })
+router.get('/trips', trips.list)
+router.get('/trips/:id', require('../middlewares/load-item'), trips.show)
+router.get('/calculate', validate(costs), calc.calculate)
+router.get('/history', calc.history)
+router.delete('/history', calc.clear)
+router.all('/history', (req, res, next) => {
+  res.set('Allow', 'GET, DELETE')
+  next(Object.assign(new Error('Method not allowed'), { status: 405 }))
+})
+module.exports = router
