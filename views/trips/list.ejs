@@ -1,0 +1,56 @@
+<%- include('../partials/header', { title: 'Trips' }) %>
+<div class="row">
+  <h1>My trips</h1>
+  <a class="button" href="/trips/new">+ New trip</a>
+</div>
+<% if (message) { %><p role="status"><%= message %></p><% } %>
+
+<form class="filters">
+  <label>Search
+    <input name="q" value="<%= filters.q %>" placeholder="Title or country code">
+  </label>
+  <label>Status
+    <select name="status">
+      <option value="">All</option>
+      <% for (const status of schema.trips.status.options) { %>
+        <option <%= filters.status === status ? 'selected' : '' %>><%= status %></option>
+      <% } %>
+    </select>
+  </label>
+  <label>Sort by
+    <select name="sort">
+      <% for (const key of sorts) { %>
+        <option value="<%= key %>" <%= filters.sort === key ? 'selected' : '' %>><%= schema.trips[key].label %></option>
+      <% } %>
+    </select>
+  </label>
+  <label>Order
+    <select name="order">
+      <option value="asc" <%= filters.order === 'asc' ? 'selected' : '' %>>Ascending</option>
+      <option value="desc" <%= filters.order === 'desc' ? 'selected' : '' %>>Descending</option>
+    </select>
+  </label>
+  <label>Per page
+    <input name="limit" type="number" min="1" max="100" required value="<%= filters.limit %>">
+  </label>
+  <button>Apply</button>
+  <a href="/trips">Reset</a>
+</form>
+
+<p><%= total %> trips · Page <%= filters.page %></p>
+<div class="cards">
+  <% for (const trip of rows) { %>
+    <section>
+      <small><%= trip.country %> · <%= trip.status %></small>
+      <h2><a href="/trips/<%= trip.id %>"><%= trip.title %></a></h2>
+      <p><%= trip.startDate %> → <%= trip.endDate %></p>
+      <strong><%= money(trip.budget) %></strong>
+    </section>
+  <% } %>
+</div>
+<% if (!rows.length) { %><p>No trips on this page. <a href="/trips">Show all</a></p><% } %>
+<div class="row">
+  <% if (filters.page > 1) { %><a href="<%= link(filters.page - 1) %>">Previous</a><% } %>
+  <% if (filters.page * filters.limit < total) { %><a href="<%= link(filters.page + 1) %>">Next</a><% } %>
+</div>
+<%- include('../partials/footer') %>

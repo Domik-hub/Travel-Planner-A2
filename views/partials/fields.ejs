@@ -1,0 +1,30 @@
+<div class="grid">
+  <% for (const [key, rule] of Object.entries(fields)) {
+    const value = values[key] ?? ''
+    const required = rule.required ? 'required' : ''
+  %>
+    <label>
+      <%= rule.label %>
+      <% if (rule.type === 'enum') { %>
+        <select name="<%= key %>" <%= required %>>
+          <option value="">Choose…</option>
+          <% for (const option of rule.options) { %>
+            <option <%= value === option ? 'selected' : '' %>><%= option %></option>
+          <% } %>
+        </select>
+      <% } else if (rule.type === 'date') { %>
+        <input type="date" name="<%= key %>" value="<%= value %>" max="9999-12-31" <%= required %>>
+      <% } else if (rule.type === 'string') { %>
+        <input type="text" name="<%= key %>" value="<%= value %>" <%= required %>
+               minlength="<%= rule.min %>" maxlength="<%= rule.max %>">
+      <% } else { %>
+        <input type="number" name="<%= key %>" value="<%= value %>" <%= required %>
+               min="<%= rule.min %>" step="<%= rule.type === 'integer' ? 1 : 'any' %>"
+               <% if (rule.max !== undefined) { %>max="<%= rule.max %>"<% } %>>
+      <% } %>
+      <% if (errors[key]) { %>
+        <span class="bad" id="<%= key %>-error"><%= errors[key] %></span>
+      <% } %>
+    </label>
+  <% } %>
+</div>
